@@ -1,0 +1,88 @@
+[
+  {
+    "id": "tsukui_care1_home",
+    "provider": "ツクイ",
+    "planName": "要介護1・在宅",
+    "totalMonthly": 109393,
+    "breakdown": {
+      "homeService": 109393
+    },
+    "note": "在宅サービス月額の参考例",
+    "source": "ツクイ公式サイト"
+  },
+  {
+    "id": "tsukui_care1_kaigo_yuryo",
+    "provider": "ツクイ",
+    "planName": "要介護1・介護付き有料老人ホーム",
+    "totalMonthly": 344080,
+    "breakdown": {
+      "serviceAndHousing": 344080
+    },
+    "note": "住まい費込みの総額参考例",
+    "source": "ツクイ公式サイト"
+  },
+  {
+    "id": "tsukui_care1_sahuju",
+    "provider": "ツクイ",
+    "planName": "要介護1・サービス付き高齢者向け住宅",
+    "totalMonthly": 205243,
+    "breakdown": {
+      "serviceAndHousing": 205243
+    },
+    "note": "サ高住の総額参考例",
+    "source": "ツクイ公式サイト"
+  },
+  {
+    "id": "tsukui_care3_home",
+    "provider": "ツクイ",
+    "planName": "要介護3・在宅",
+    "totalMonthly": 120763,
+    "note": "在宅サービス月額の参考例（要介護3）",
+    "source": "ツクイ公式サイト"
+  },
+  {
+    "id": "tsukui_care3_kaigo_yuryo",
+    "provider": "ツクイ",
+    "planName": "要介護3・介護付き有料老人ホーム",
+    "totalMonthly": 348130,
+    "note": "住まい費込みの総額参考例（要介護3）",
+    "source": "ツクイ公式サイト"
+  },
+  {
+    "id": "nichii_group_home",
+    "provider": "ニチイケアセンター奥町",
+    "planName": "グループホーム",
+    "initialCost": 148000,
+    "totalMonthly": 130070,
+    "breakdown": {
+      "serviceNote": "別途介護保険利用料が加算"
+    },
+    "note": "敷金148,000円。介護保険利用料は別途",
+    "source": "ニチイ公式サイト"
+  },
+  {
+    "id": "sompo_kaigo_yuryo",
+    "provider": "SOMPOケア",
+    "planName": "介護付きホーム（前払いプランなし）",
+    "initialCost": 0,
+    "totalMonthlyTypical": 202794,
+    "totalMonthlyRange": {
+      "min": 178000,
+      "max": 238000
+    },
+    "note": "前払い0円プランでも月額20万円前後が目安",
+    "source": "SOMPOケア公式サイト"
+  },
+  {
+    "id": "benesse_premium",
+    "provider": "ベネッセのあるホーム（プレミアム例）",
+    "planName": "介護付きホーム（プレミアム）",
+    "breakdown": {
+      "foodMaterials": 78360,
+      "management": 305250,
+      "additionalCare": 165000
+    },
+    "note": "手厚い人員体制の住まいは高価格帯になる",
+    "source": "ベネッセのあるホーム公式サイト"
+  }
+]

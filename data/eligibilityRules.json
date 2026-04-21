@@ -1,0 +1,96 @@
+{
+  "careLevelValues": {
+    "support1": 1,
+    "support2": 2,
+    "care1": 3,
+    "care2": 4,
+    "care3": 5,
+    "care4": 6,
+    "care5": 7
+  },
+  "careLevelLabels": {
+    "support1": "要支援1",
+    "support2": "要支援2",
+    "care1": "要介護1",
+    "care2": "要介護2",
+    "care3": "要介護3",
+    "care4": "要介護4",
+    "care5": "要介護5"
+  },
+  "serviceRequirements": {
+    "home_visit_care": {
+      "minCareLevelValue": 1,
+      "requiresDementia": false,
+      "requiresCommute": false,
+      "note": "要支援1から利用可能"
+    },
+    "home_daycare": {
+      "minCareLevelValue": 1,
+      "requiresDementia": false,
+      "requiresCommute": true,
+      "note": "通所できることが必要"
+    },
+    "home_shortterm_life": {
+      "minCareLevelValue": 1,
+      "requiresDementia": false,
+      "requiresCommute": false,
+      "note": "要支援1から利用可能"
+    },
+    "home_shortterm_medical": {
+      "minCareLevelValue": 3,
+      "requiresDementia": false,
+      "requiresCommute": false,
+      "note": "要介護1以上を推奨"
+    },
+    "residential_tokuyo": {
+      "minCareLevelValue": 5,
+      "requiresDementia": false,
+      "requiresCommute": false,
+      "note": "原則、要介護3以上が対象"
+    },
+    "residential_roken": {
+      "minCareLevelValue": 3,
+      "requiresDementia": false,
+      "requiresCommute": false,
+      "note": "要介護1以上"
+    },
+    "residential_group_home": {
+      "minCareLevelValue": 2,
+      "requiresDementia": true,
+      "requiresCommute": false,
+      "note": "認知症の診断があり、要支援2以上が対象"
+    },
+    "residential_tokutei": {
+      "minCareLevelValue": 3,
+      "requiresDementia": false,
+      "requiresCommute": false,
+      "note": "要介護1以上"
+    },
+    "residential_sahuju": {
+      "minCareLevelValue": 3,
+      "requiresDementia": false,
+      "requiresCommute": false,
+      "note": "自立度がある程度保たれている方向け"
+    }
+  },
+  "budgetClasses": {
+    "low": {
+      "maxMonthly": 50000,
+      "description": "月5万円未満",
+      "prioritize": ["home"],
+      "note": "在宅系中心。家族の協力が重要になります"
+    },
+    "mid": {
+      "maxMonthly": 160000,
+      "description": "月5〜16万円",
+      "prioritize": ["home", "residential"],
+      "note": "在宅継続と一部の施設系を比較できます"
+    },
+    "high": {
+      "maxMonthly": 999999,
+      "description": "月16万円以上",
+      "prioritize": ["home", "residential"],
+      "note": "介護付きホームなど幅広い選択肢を検討できます"
+    }
+  }
+}

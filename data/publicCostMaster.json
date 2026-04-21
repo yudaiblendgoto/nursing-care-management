@@ -1,0 +1,117 @@
+{
+  "note": "公的介護保険ベースの参考価格（自己負担1割の場合）。実際の費用は地域・加算・施設条件などにより異なります。",
+  "homeServices": {
+    "visitCare": {
+      "bodyAssist30min": {
+        "label": "訪問介護（身体介護30分以上60分未満）",
+        "selfPayPerVisit": 424,
+        "unit": "1回あたり"
+      },
+      "bodyAssist60min": {
+        "label": "訪問介護（身体介護60分以上90分未満）",
+        "selfPayPerVisit": 584,
+        "unit": "1回あたり"
+      },
+      "lifeAssist45min": {
+        "label": "訪問介護（生活援助45分以上）",
+        "selfPayPerVisit": 241,
+        "unit": "1回あたり"
+      }
+    },
+    "daycare": {
+      "label": "通所介護（7〜8時間）",
+      "selfPayPerVisitMin": 685,
+      "selfPayPerVisitMax": 1194,
+      "selfPayPerVisitTypical": 850,
+      "foodCostPerDay": 650,
+      "unit": "1回あたり",
+      "note": "食費は全額自己負担"
+    },
+    "shorttermLife": {
+      "label": "短期入所生活介護",
+      "selfPayPerDayMin": 629,
+      "selfPayPerDayMax": 922,
+      "selfPayPerDayTypical": 750,
+      "foodAndStayPerDay": 1700,
+      "unit": "1日あたり",
+      "note": "食費・滞在費が別途必要"
+    },
+    "shorttermMedical": {
+      "label": "短期入所療養介護",
+      "selfPayPerDayMin": 865,
+      "selfPayPerDayMax": 1090,
+      "selfPayPerDayTypical": 980,
+      "foodAndStayPerDay": 1700,
+      "unit": "1日あたり",
+      "note": "食費・滞在費が別途必要"
+    }
+  },
+  "residentialServices": {
+    "tokuyo": {
+      "label": "特別養護老人ホーム（ユニット型個室）",
+      "serviceMonthlyMin": 22266,
+      "serviceMonthlyMax": 31737,
+      "serviceMonthlyTypical": 27000,
+      "foodMonthly": 45000,
+      "housingMonthly": 60000,
+      "dailyLifeMonthly": 10000,
+      "note": "食費・居住費・日常生活費が別途。低所得者向け軽減制度あり",
+      "eligibility": "原則、要介護3以上"
+    },
+    "roken": {
+      "label": "介護老人保健施設（多床室〜ユニット型）",
+      "serviceMonthlyMin": 26652,
+      "serviceMonthlyMax": 33831,
+      "serviceMonthlyTypical": 30000,
+      "foodMonthly": 45000,
+      "housingMonthly": 50000,
+      "dailyLifeMonthly": 5000,
+      "note": "食費・居住費が別途。在宅復帰を支援する施設",
+      "eligibility": "要介護1〜5"
+    },
+    "groupHome": {
+      "label": "認知症グループホーム",
+      "serviceMonthlyMin": 25023,
+      "serviceMonthlyMax": 28081,
+      "serviceMonthlyTypical": 26000,
+      "rentManagementMonthly": 80000,
+      "foodMonthly": 45000,
+      "otherMonthly": 5000,
+      "note": "家賃・管理費・食費等が別途。ニチイケアセンター奥町：月額130,070円＋介護保険利用料を参考",
+      "eligibility": "認知症あり、要支援2または要介護1〜5"
+    },
+    "tokutei": {
+      "label": "特定施設入居者生活介護（介護付き有料老人ホーム）",
+      "serviceMonthlyMin": 18012,
+      "serviceMonthlyMax": 27018,
+      "serviceMonthlyTypical": 22000,
+      "rentManagementFoodMonthlyMin": 150000,
+      "rentManagementFoodMonthlyMax": 220000,
+      "rentManagementFoodMonthlyTypical": 180000,
+      "note": "食費・家賃・管理費等が別途。民間施設は価格帯が広い",
+      "eligibility": "要介護1〜5"
+    },
+    "sahuju": {
+      "label": "サービス付き高齢者向け住宅",
+      "homeServiceMonthlyMin": 10000,
+      "homeServiceMonthlyMax": 25000,
+      "homeServiceMonthlyTypical": 15000,
+      "rentManagementMonthlyMin": 80000,
+      "rentManagementMonthlyMax": 120000,
+      "rentManagementMonthlyTypical": 100000,
+      "foodMonthly": 45000,
+      "note": "在宅サービスを別途利用する形。介護サービス費は居宅介護保険の適用範囲内",
+      "eligibility": "要介護1〜5（自立度が高めの方向き）"
+    }
+  },
+  "monthlyLimits": {
+    "support1": 5032,
+    "support2": 10531,
+    "care1": 16765,
+    "care2": 19705,
+    "care3": 27048,
+    "care4": 30938,
+    "care5": 36217,
+    "note": "居宅サービス計画の月額限度額（1割負担上限）。超過分は10割自己負担"
+  }
+}

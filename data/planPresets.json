@@ -1,0 +1,189 @@
+{
+  "homePlans": [
+    {
+      "id": "home_minimal",
+      "name": "家族中心のサポートプラン",
+      "description": "ご家族が主体的に介護を担い、ヘルパーはサポート役として活用するプランです",
+      "targetPerson": "ご家族が積極的に介護できる方、要介護度が軽めの方",
+      "services": [
+        { "serviceId": "home_visit_care", "frequencyLabel": "週2〜3回", "visitsPerMonth": 8, "durationMin": 30, "durationMax": 60 }
+      ],
+      "familyBurden": "high",
+      "requiresCommute": false,
+      "priorities": ["コストを抑えられる", "ご本人が住み慣れた自宅で過ごせる", "家族との時間が多く取れる"],
+      "compromises": ["家族の負担が比較的大きい", "専門的なサポートの量は少なめ"],
+      "suitableForFamilyWish": ["family_heavy"],
+      "boostKeywords": ["wants_home", "family_burden"]
+    },
+    {
+      "id": "home_visit_basic",
+      "name": "訪問介護プラン",
+      "description": "ヘルパーが週3〜4回訪問。入浴・食事の介助や生活サポートを行います",
+      "targetPerson": "自宅で過ごしたい方、家族の負担をある程度減らしたい方",
+      "services": [
+        { "serviceId": "home_visit_care", "frequencyLabel": "週3〜4回（身体介護60分）", "visitsPerMonth": 14, "durationMin": 60, "durationMax": 60 },
+        { "serviceId": "home_visit_care", "frequencyLabel": "週2回（生活援助45分）", "visitsPerMonth": 8, "durationMin": 45, "durationMax": 45, "isLifeAssist": true }
+      ],
+      "familyBurden": "medium",
+      "requiresCommute": false,
+      "priorities": ["自宅で過ごしやすい", "入浴・食事サポートが受けられる", "生活全般のサポートが充実"],
+      "compromises": ["通いのサービスは少ない", "日中の長時間サポートは別途必要"],
+      "suitableForFamilyWish": ["family_heavy", "balanced"],
+      "boostKeywords": ["bathing_care", "wants_home"]
+    },
+    {
+      "id": "home_daycare_basic",
+      "name": "デイサービスプラン",
+      "description": "週3回デイサービスに通い、入浴・食事・体操などを受けます。外出・交流の機会にもなります",
+      "targetPerson": "外出ができる方、社会参加したい方、家族の負担を減らしたい方",
+      "services": [
+        { "serviceId": "home_daycare", "frequencyLabel": "週3回", "visitsPerMonth": 12, "includesFood": true }
+      ],
+      "familyBurden": "medium",
+      "requiresCommute": true,
+      "priorities": ["ご本人の社会参加・生きがいにつながる", "入浴・食事が施設でカバーされる", "家族が安心して外出できる時間ができる"],
+      "compromises": ["通えない日のサポートは家族中心", "送迎が必要"],
+      "suitableForFamilyWish": ["balanced", "outsource_all"],
+      "boostKeywords": ["outdoor_activity", "daytime_alone"]
+    },
+    {
+      "id": "home_balanced",
+      "name": "バランス在宅プラン",
+      "description": "訪問介護とデイサービスを組み合わせたスタンダードなプランです",
+      "targetPerson": "在宅継続を希望し、外部サービスも積極的に活用したい方",
+      "services": [
+        { "serviceId": "home_visit_care", "frequencyLabel": "週3回（身体介護60分）", "visitsPerMonth": 12, "durationMin": 60 },
+        { "serviceId": "home_daycare", "frequencyLabel": "週2回", "visitsPerMonth": 8, "includesFood": true }
+      ],
+      "familyBurden": "low",
+      "requiresCommute": true,
+      "priorities": ["自宅中心の生活を維持できる", "訪問とデイのバランスが良い", "ご本人の生活リズムが整いやすい"],
+      "compromises": ["デイに通える日が限られる", "通えない場合は別プランを検討"],
+      "suitableForFamilyWish": ["balanced", "outsource_all"],
+      "boostKeywords": ["wants_home", "daytime_alone"]
+    },
+    {
+      "id": "home_daycare_full",
+      "name": "デイサービス集中活用プラン",
+      "description": "平日ほぼ毎日デイサービスを利用。日中の介護負担を最小化します",
+      "targetPerson": "毎日外出できる方、日中独居になりがちな方、家族の仕事都合でサポートが難しい方",
+      "services": [
+        { "serviceId": "home_daycare", "frequencyLabel": "週5回（ほぼ毎日）", "visitsPerMonth": 20, "includesFood": true }
+      ],
+      "familyBurden": "low",
+      "requiresCommute": true,
+      "priorities": ["日中の介護を外部にまかせられる", "ご本人の活動の場が増える", "家族が働きながらでも支えやすい"],
+      "compromises": ["毎日通うため体力が必要", "夜間・週末は別途サポートが必要"],
+      "suitableForFamilyWish": ["outsource_all", "balanced"],
+      "boostKeywords": ["daytime_alone", "outdoor_activity"]
+    },
+    {
+      "id": "home_full_support",
+      "name": "在宅フルサポートプラン",
+      "description": "訪問介護・デイサービス・ショートステイを組み合わせた手厚いプランです",
+      "targetPerson": "介護度が高めで在宅継続を希望する方、家族の負担軽減も大切にしたい方",
+      "services": [
+        { "serviceId": "home_visit_care", "frequencyLabel": "週4回（身体介護60分）", "visitsPerMonth": 16, "durationMin": 60 },
+        { "serviceId": "home_daycare", "frequencyLabel": "週3回", "visitsPerMonth": 12, "includesFood": true },
+        { "serviceId": "home_shortterm_life", "frequencyLabel": "月2泊", "daysPerMonth": 2 }
+      ],
+      "familyBurden": "low",
+      "requiresCommute": true,
+      "priorities": ["充実したサポートで安心して在宅が続けられる", "家族がまとまった休みを取れる", "緊急時のバックアップにもなる"],
+      "compromises": ["費用が高め", "スケジュール管理が必要"],
+      "suitableForFamilyWish": ["outsource_all", "balanced"],
+      "boostKeywords": ["family_burden", "wants_home", "night_concern"]
+    },
+    {
+      "id": "home_respite_focus",
+      "name": "レスパイト重視プラン",
+      "description": "ショートステイを多めに取り入れ、家族がまとまって休める仕組みを作るプランです",
+      "targetPerson": "家族の介護疲れが心配、定期的に家族がリフレッシュする時間が必要な方",
+      "services": [
+        { "serviceId": "home_visit_care", "frequencyLabel": "週3回", "visitsPerMonth": 12, "durationMin": 60 },
+        { "serviceId": "home_daycare", "frequencyLabel": "週2回", "visitsPerMonth": 8, "includesFood": true },
+        { "serviceId": "home_shortterm_life", "frequencyLabel": "月7〜8泊", "daysPerMonth": 7 }
+      ],
+      "familyBurden": "low",
+      "requiresCommute": true,
+      "priorities": ["家族が定期的にまとめて休める", "緊急時の入所体制ができる", "介護継続のペースが作りやすい"],
+      "compromises": ["ショートステイに慣れるまで時間がかかる場合がある", "費用が高め"],
+      "suitableForFamilyWish": ["outsource_all", "balanced"],
+      "boostKeywords": ["family_burden", "night_concern"]
+    },
+    {
+      "id": "home_night_care",
+      "name": "夜間対応強化プラン",
+      "description": "昼間のデイサービスに加え、夜間の見守りや緊急対応を組み合わせたプランです",
+      "targetPerson": "夜間の転倒や急変が不安な方、夜間に一人になる時間がある方",
+      "services": [
+        { "serviceId": "home_daycare", "frequencyLabel": "週3回", "visitsPerMonth": 12, "includesFood": true },
+        { "serviceId": "home_visit_care", "frequencyLabel": "週2回（夜間対応）", "visitsPerMonth": 8, "durationMin": 30, "isNight": true }
+      ],
+      "familyBurden": "low",
+      "requiresCommute": true,
+      "priorities": ["昼も夜も安心できる体制が作れる", "急変時に対応できる", "在宅生活の継続が安心して続けられる"],
+      "compromises": ["費用が高め", "サービス調整が複雑になる"],
+      "suitableForFamilyWish": ["outsource_all"],
+      "boostKeywords": ["night_concern", "medical_care"]
+    }
+  ],
+  "residentialPlans": [
+    {
+      "id": "residential_tokuyo_standard",
+      "name": "特養（特別養護老人ホーム）",
+      "description": "公的な施設で24時間介護が受けられます。費用が比較的安く、長期入居を前提としています",
+      "targetPerson": "要介護3以上、24時間の見守りが必要な方、長期的な生活の場を探している方",
+      "familyBurden": "low",
+      "priorities": ["公的施設で費用が安定している", "24時間365日の専門的な介護が受けられる", "家族の介護負担がほぼなくなる"],
+      "compromises": ["待機期間が長いことが多い（地域による）", "個室環境は施設によって異なる", "在宅復帰は前提としない"],
+      "requiresCareLevel": "care3",
+      "boostKeywords": ["family_burden", "night_concern"]
+    },
+    {
+      "id": "residential_roken_standard",
+      "name": "老健（介護老人保健施設）",
+      "description": "リハビリと介護が充実した施設です。在宅復帰を目指している方に向いています",
+      "targetPerson": "リハビリで回復を目指したい方、退院後の受け皿が必要な方、一定期間の集中的なケアが必要な方",
+      "familyBurden": "low",
+      "priorities": ["リハビリが充実している", "医療ケアと介護が一体で受けられる", "在宅復帰を目指せる"],
+      "compromises": ["長期入居は難しく、3〜6か月程度での退所を求められることがある", "永住の場としては向いていない"],
+      "requiresCareLevel": "care1",
+      "boostKeywords": ["rehabilitation", "medical_care"]
+    },
+    {
+      "id": "residential_group_home_standard",
+      "name": "グループホーム（認知症対応）",
+      "description": "認知症の方が少人数で共同生活を送る施設です。アットホームな環境でゆっくり過ごせます",
+      "targetPerson": "認知症がある方、少人数の穏やかな環境を希望する方",
+      "familyBurden": "low",
+      "priorities": ["認知症の方が落ち着いて生活できる環境", "少人数で顔なじみになれる", "アットホームな雰囲気"],
+      "compromises": ["認知症の診断が必要", "要支援2か要介護1以上が条件", "費用は月15万円前後〜"],
+      "requiresCareLevel": "support2",
+      "requiresDementia": true,
+      "boostKeywords": ["dementia_care", "night_concern"]
+    },
+    {
+      "id": "residential_tokutei_mid",
+      "name": "介護付き有料老人ホーム",
+      "description": "民間の有料老人ホームで24時間介護を受けられます。環境や設備が充実していることが多いです",
+      "targetPerson": "家族の負担を最小化したい方、環境にこだわりたい方、早期に入居したい方",
+      "familyBurden": "low",
+      "priorities": ["充実した環境で安心して過ごせる", "待機期間が短いことが多い", "家族が安心して仕事・生活に専念できる"],
+      "compromises": ["費用が高め（月20万円前後〜）", "施設によってサービスの差がある"],
+      "requiresCareLevel": "care1",
+      "boostKeywords": ["family_burden", "night_concern"]
+    },
+    {
+      "id": "residential_sahuju_standard",
+      "name": "サービス付き高齢者向け住宅（サ高住）",
+      "description": "安否確認・生活相談つきの賃貸住宅です。施設感なく「住まい」として過ごしながら、必要なサービスを選べます",
+      "targetPerson": "ある程度自分でできることが多い方、施設ではなく「住まい」として暮らしたい方",
+      "familyBurden": "medium",
+      "priorities": ["賃貸住宅として自分のペースで生活できる", "必要なサービスを選んで組み合わせられる", "施設より自由度が高い"],
+      "compromises": ["介護が重くなると対応が難しくなる場合がある", "介護サービスは別途手配が必要"],
+      "requiresCareLevel": "care1",
+      "boostKeywords": ["wants_home", "outdoor_activity"]
+    }
+  ]
+}
